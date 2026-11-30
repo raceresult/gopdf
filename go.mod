@@ -1,6 +1,6 @@
 module github.com/raceresult/gopdf
 
-go 1.18.0
+go 1.18
 
 require (
 	github.com/boombuler/barcode v1.1.0
